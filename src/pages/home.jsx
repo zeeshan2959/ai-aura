@@ -1,4 +1,3 @@
-import React from 'react'
 import Header from '../components/header/header'
 import { HeroSection } from '../components/hero-section/hero-section'
 import { AuraCore } from '../components/aura-core/aura-core'
