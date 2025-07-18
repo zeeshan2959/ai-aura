@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -10,4 +14,41 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+
+div.custom-icon {
+  display: inline-block;
+  position: relative;
+}
+
+div.custom-icon:after {
+  display: block;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 14px;
+  content: "";
+  left: -5px;
+  top: 80px;
+  background-image: url('./assets/line.png'); 
+}
+
+@media(max-width:1024px){
+  div.custom-icon:after {
+    top: 40px;
+  }
+  
+}
+@media(max-width:767px){
+  div.custom-icon:after {
+    top: 35px;
+  }
+  
+}
+@media(max-width:640px){
+  div.custom-icon:after {
+    top: 25px;
+  }
+  
 }
