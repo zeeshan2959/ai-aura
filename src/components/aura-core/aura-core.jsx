@@ -1,6 +1,6 @@
 import { Card } from '../common/card'
 
-export const AuraCore = () => {
+export const AuraCore = ({ withoutHeading }) => {
   const cardData = [
     {
       icon: '/internal_job_board.svg',
@@ -35,14 +35,18 @@ export const AuraCore = () => {
   ]
   return (
     <>
-      <div className='text-2xl sm:text-4xl md:text-5xl lg:text-6xl lg:text-8xl font-oxanium font-medium flex justify-center max-w-7xl mx-auto text-center px-6'>
-        <span className='text-white'>What is</span>
-        <div className='text-[#04D1D6] ml-1 sm:ml-4 custom-icon'>AIAURA Core</div>
-        <span className='text-white'>?</span>
-      </div>
-      <div className='font-lato font-light text-base sm:text-xl text-white max-w-7xl mx-auto text-center mt-6 px-6 sm:px-24'>
-        <strong>AIAURA</strong> Core is your central hub for internal hiring, referrals, and recruiter-to-recruiter collaboration. Purpose-built for recruitment agencies and talent teams, it helps you fill roles faster, reduce costs, and activate talent you already know and unlock new value from your existing networks.
-      </div>
+      {!withoutHeading &&
+        <>
+          <div className='text-2xl sm:text-4xl md:text-5xl lg:text-6xl lg:text-8xl font-oxanium font-medium flex justify-center max-w-7xl mx-auto text-center px-6'>
+            <span className='text-white'>What is</span>
+            <div className='text-[#04D1D6] ml-1 sm:ml-4 custom-icon'>AIAURA Core</div>
+            <span className='text-white'>?</span>
+          </div>
+          <div className='font-lato font-light text-base sm:text-xl text-white max-w-7xl mx-auto text-center mt-6 px-6 sm:px-24'>
+            <strong>AIAURA</strong> Core is your central hub for internal hiring, referrals, and recruiter-to-recruiter collaboration. Purpose-built for recruitment agencies and talent teams, it helps you fill roles faster, reduce costs, and activate talent you already know and unlock new value from your existing networks.
+          </div>
+        </>
+      }
       <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 xl:gap-20 px-6 mt-16">
         {cardData.map((item, index) => {
           return (

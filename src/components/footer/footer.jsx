@@ -7,8 +7,8 @@ const navigation = {
         { name: 'Our Impact Fund', href: '#' },
     ],
     about: [
-        { name: 'About Us', href: '#' },
-        { name: 'Contact us', href: '#' },
+        { name: 'About Us', href: '/about' },
+        { name: 'Contact us', href: '/contact' },
     ],
     social: [
         {

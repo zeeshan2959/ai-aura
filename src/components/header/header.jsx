@@ -3,10 +3,10 @@ import { Button } from '../common/button'
 import { Link } from 'react-router-dom'
 
 const navigation = [
-  { name: 'Home', href: '#' },
+  { name: 'Home', href: '/' },
   { name: 'Product', href: '#' },
-  { name: 'About Us', href: '#' },
-  { name: 'Contact Us', href: '#' },
+  { name: 'About Us', href: '/about' },
+  { name: 'Contact Us', href: '/contact' },
 ]
 
 export default function Header() {
@@ -38,9 +38,9 @@ export default function Header() {
         {/* Desktop Nav Links */}
         <div className="hidden lg:flex lg:gap-6 xl:gap-x-12 bg-gradient-to-b from-[rgba(255,255,255,0.1)] to-[rgba(255,255,255,0)] px-10">
           {navigation.map((item) => (
-            <a
+            <Link
               key={item.name}
-              href={item.href}
+              to={item.href}
               onClick={() => setActiveLink(item.name)}
               className={`font-oxanium text-[16px] py-4 uppercase border-t-0 border-x-0
                 ${activeLink === item.name
@@ -48,7 +48,7 @@ export default function Header() {
                   : 'text-white border border-transparent'}`}
             >
               {item.name}
-            </a>
+            </Link>
           ))}
         </div>
 
@@ -68,9 +68,9 @@ export default function Header() {
         }`}
       >
         {navigation.map((item) => (
-          <a
+          <Link
             key={item.name}
-            href={item.href}
+            to={item.href}
             onClick={() => {
               setActiveLink(item.name)
               setMobileMenuOpen(false)
@@ -81,7 +81,7 @@ export default function Header() {
                 : 'text-white border border-transparent'}`}
           >
             {item.name}
-          </a>
+          </Link>
         ))}
       </div>
     </header>
