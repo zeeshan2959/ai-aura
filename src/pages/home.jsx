@@ -11,8 +11,8 @@ import Footer from '../components/footer/footer'
 export const Home = () => {
     return (
         <div className='bg-[#000f2c]'>
-            <div style={{ backgroundImage: `url('/hero_background.svg')` }} 
-            className="relative bg-cover bg-no-repeat bg-center w-full h-[120vh]">
+            <div style={{ backgroundImage: `url('/hero_background.svg')` }}
+                className="relative bg-cover bg-no-repeat bg-center w-full h-[120vh]">
                 <Header />
                 <HeroSection />
             </div>

@@ -1,41 +1,41 @@
 import { Link } from "react-router-dom"
 
 const navigation = {
-    solutions: [
-        { name: 'Shihami is the world’s leading NFTs marketplace where you can discover, sell and bid NFTs and get rich' },
-    ],
     support: [
-        { name: 'Submit ticket', href: '#' },
-        { name: 'Documentation', href: '#' },
-        { name: 'Guides', href: '#' },
+        { name: 'Pricing Plans', href: '#' },
+        { name: 'Become a Partner ', href: '#' },
+        { name: 'Our Impact Fund', href: '#' },
     ],
     about: [
-        { name: 'About', href: '#' },
-        { name: 'Blog', href: '#' },
-        { name: 'Jobs', href: '#' },
-        { name: 'Press', href: '#' },
+        { name: 'About Us', href: '#' },
+        { name: 'Contact us', href: '#' },
     ],
     social: [
         {
-            name: 'Youtube',
+            name: 'Linkedin',
             href: '#',
-            icon: '/youtube.svg',
+            icon: '/linkedin.svg',
         },
-        {
-            name: 'Twitter',
-            href: '#',
-            icon: '/twitter.svg',
-        },
-        {
-            name: 'Facebook',
-            href: '#',
-            icon: '/facebook.svg',
-        },
-        {
-            name: 'Google',
-            href: '#',
-            icon: '/google.svg',
-        },
+        // {
+        //     name: 'Youtube',
+        //     href: '#',
+        //     icon: '/youtube.svg',
+        // },
+        // {
+        //     name: 'Twitter',
+        //     href: '#',
+        //     icon: '/twitter.svg',
+        // },
+        // {
+        //     name: 'Facebook',
+        //     href: '#',
+        //     icon: '/facebook.svg',
+        // },
+        // {
+        //     name: 'Google',
+        //     href: '#',
+        //     icon: '/google.svg',
+        // },
     ]
 }
 
@@ -54,27 +54,22 @@ export default function Footer() {
                     <div className="mt-16 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
                         <div className="md:grid col-span-2 sm:col-span-1 sm:grid-cols-1 md:gap-8 sm:pr-20 order-2 sm:order-1">
                             <div>
-                                <ul role="list" className="space-y-4">
-                                    {navigation.solutions.map((item) => (
-                                        <li key={item.name}>
-                                            <p className="text-base text-gray-400 hover:text-white font-lato">
-                                                {item.name}
-                                            </p>
-                                        </li>
-                                    ))}
-                                </ul>
+                                <h3 className="text-sm/6 font-semibold text-white font-oxanium">AIAURA Core</h3>
+                                <p className="text-base text-gray-400 hover:text-white font-lato">
+                                    Designed for recruiters, talent teams, and agencies, AIAURA Core is your intelligent operating system for hiring. From seamless internal mobility to recruiter collaboration, AI-matching, and real-time analytics, <strong>AIAURA Core</strong> transforms recruitment into a streamlined, data-driven process—so you can consistently place the right talent, faster and with less effort.
+                                </p>
                                 <div className="flex gap-x-6 my-12">
                                     {navigation.social.map((item) => (
                                         <Link name={item.name} to={item.href} className="text-gray-400 hover:text-gray-300">
                                             <span className="sr-only">{item.name}</span>
-                                            <img src={`${item.icon}`} />
+                                            <img src={`${item.icon}`} className="h-8 w-full"/>
                                         </Link>
                                     ))}
                                 </div>
-                                <p className="text-base text-gray-400 hover:text-white font-lato">All rights reserved @dlabs</p>
+                                <p className="text-base text-gray-400 hover:text-white font-lato">Copyright &copy; 2025 AIAURA Group Ltd. All Rights Reserved</p>
                             </div>
                         </div>
-                        <div className="grid grid-cols-2 gap-8 order-1 sm:order-1">
+                        <div className="grid grid-cols-2 col-span-2 sm:col-span-1 gap-8 order-1 sm:order-1">
                             <div>
                                 <h3 className="text-sm/6 font-semibold text-white font-oxanium">About</h3>
                                 <ul role="list" className="mt-6 space-y-4">

@@ -18,7 +18,7 @@ export const WhyRecrutersChoose = () => {
                 </div>
 
                 <h2 className="relative z-10 text-3xl md:text-6xl font-medium font-oxanium mb-6">
-                    Why Recruiters Choose <span className="text-[#04D1D6]">AIAURA</span>
+                    Why Recruiters Choose <span className="text-[#04D1D6]">AIAURA Core</span>
                 </h2>
                 <div className="relative z-10 flex flex-col md:flex-row justify-between items-end gap-10">
                     <div className="">
@@ -29,7 +29,7 @@ export const WhyRecrutersChoose = () => {
                     </div>
                 </div>
             </div>
-            <img src="/circle2.png" alt="AI AURA" className='h-[600px] absolute z-0 top-[5%] left-[8%]'/>
+            <img src="/circle2.png" alt="AI AURA" className='h-[400px] md:h-[600px] absolute z-0 top-[5%] left-[8%] overfolw-x-hidden'/>
         </div>
     )
 }

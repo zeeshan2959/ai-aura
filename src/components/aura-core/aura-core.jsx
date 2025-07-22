@@ -41,12 +41,12 @@ export const AuraCore = () => {
         <span className='text-white'>?</span>
       </div>
       <div className='font-lato font-light text-base sm:text-xl text-white max-w-7xl mx-auto text-center mt-6 px-6 sm:px-24'>
-        AIAURA Core is a cutting-edge internal mobility and referral marketplace platform, purpose- built for recruitment agencies and in-house talent teams. As part of the AIAURA ecosystem, it delivers a seamless, branded experience that reduces cost-per-hire, accelerates time-to-hire, and unlocks value from internal networks and previously engaged candidates.
+        <strong>AIAURA</strong> Core is your central hub for internal hiring, referrals, and recruiter-to-recruiter collaboration. Purpose-built for recruitment agencies and talent teams, it helps you fill roles faster, reduce costs, and activate talent you already know and unlock new value from your existing networks.
       </div>
       <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 xl:gap-20 px-6 mt-16">
         {cardData.map((item, index) => {
           return (
-            <Card item={item} index={index}/>
+            <Card item={item} index={index} />
           )
         })}
       </div>
