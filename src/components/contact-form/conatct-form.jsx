@@ -19,7 +19,7 @@ export const ContactForm = () => {
         },
     ]
     return (
-        <div className="max-w-7xl mx-auto mt-20 px-6">
+        <div className="relative max-w-7xl mx-auto mt-20 px-6">
             <div className="relative z-20 p-10 sm:p-16 rounded-[46px] bg-gradient-to-b from-[rgba(255,255,255,0.1)] to-[rgba(255,255,255,0.05)] border border-t-0 border-l-0 border-b-[rgba(0,170,108,0.5)] border-r-[rgba(0,170,108,0.5)] mt-20">
                 <div className="flex flex-col-reverse lg:flex-row gap-20">
                     <div className="lg:w-[55%]">
@@ -48,6 +48,7 @@ export const ContactForm = () => {
                     })}
                 </div>
             </div>
+            <img src="/circle2.png" alt="" className="absolute -left-[24%] -bottom-16 h-[600px]"/>
         </div>
     )
 }

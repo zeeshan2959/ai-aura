@@ -15,9 +15,9 @@ export default function Header() {
 
   return (
     <header id="header-section" className="relative z-50">
-      <nav aria-label="Global" className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8">
+      <nav aria-label="Global" className="mx-auto flex max-w-7xl items-center justify-between p-6">
         {/* Logo */}
-        <div className="flex lg:flex-1">
+        <div className="flex ">
           <Link to="/" className="">
             <span className="sr-only">Your Company</span>
             <img alt="" src="/logo.svg" className="h-[67px]" />
@@ -36,13 +36,13 @@ export default function Header() {
         </div>
 
         {/* Desktop Nav Links */}
-        <div className="hidden lg:flex lg:gap-6 xl:gap-x-12 bg-gradient-to-b from-[rgba(255,255,255,0.1)] to-[rgba(255,255,255,0)] px-10">
+        <div className="hidden lg:flex lg:gap-6 xl:gap-x-10 bg-gradient-to-b from-[rgba(255,255,255,0.1)] to-[rgba(255,255,255,0)] px-10">
           {navigation.map((item) => (
             <Link
               key={item.name}
               to={item.href}
               onClick={() => setActiveLink(item.name)}
-              className={`font-oxanium text-[16px] py-4 uppercase border-t-0 border-x-0
+              className={`font-oxanium text-sm py-4 uppercase border-t-0 border-x-0
                 ${activeLink === item.name
                   ? 'text-[#4BBACE] border border-b-[#4BBACE]'
                   : 'text-white border border-transparent'}`}
@@ -53,9 +53,10 @@ export default function Header() {
         </div>
 
         {/* Desktop Right Section */}
-        <div className="hidden lg:flex lg:flex-1 lg:justify-end">
-          <div className="flex items-center gap-3 xl:gap-6">
-            <Button classes="text-base py-3 px-8 rounded-full" text="Schedule a call" />
+        <div className="hidden lg:flex  lg:justify-end">
+          <div className="flex items-center gap-3">
+            <Link to="/login" className='text-sm py-3 px-8 rounded-full font-oxanium uppercase bg-[linear-gradient(90deg,_rgba(8,215,185,1)_0%,_rgba(16,170,240,1)_33%,_rgba(98,65,246,1)_66%,_rgba(169,2,255,1)_100%)] text-white '>Login</Link>
+            <Button classes="text-sm py-3 px-8 rounded-full" text="Schedule a call" />
             <img src="https://i.pravatar.cc" alt="" className="h-10 w-10 rounded-full object-cover" />
           </div>
         </div>
@@ -63,11 +64,10 @@ export default function Header() {
 
       {/* Mobile Dropdown Overlay */}
       <div
-        className={`absolute top-full left-0 w-full bg-[#0e2048] px-6 py-4 transition-all duration-300 ease-in-out ${
-          mobileMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4 pointer-events-none'
-        }`}
+        className={`absolute top-full left-0 w-full bg-[#0e2048] px-6 pt-8 pb-16 transition-all duration-300 ease-in-out ${mobileMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4 pointer-events-none'
+          }`}
       >
-        {navigation.map((item) => (
+        {navigation.map((item, idx) => (
           <Link
             key={item.name}
             to={item.href}
@@ -75,14 +75,17 @@ export default function Header() {
               setActiveLink(item.name)
               setMobileMenuOpen(false)
             }}
-            className={`block uppercase font-oxanium text-[16px] py-3 transition-colors duration-200 border-t-0 border-x-0 border-b last:border-b-0 border-gray-200/30
-              ${activeLink === item.name
+            className={`block uppercase font-oxanium text-[16px] py-3 ${idx === navigation.length - 1 ? 'mb-10' : 'mb-0'
+              } transition-colors duration-200 border-t-0 border-x-0 border-b border-gray-200/10
+      ${activeLink === item.name
                 ? 'text-[#4BBACE] border border-b-[#4BBACE]'
                 : 'text-white border border-transparent'}`}
           >
             {item.name}
           </Link>
         ))}
+
+        <Link to="/login" className='text-sm py-3 px-8 rounded-full font-oxanium uppercase bg-[linear-gradient(90deg,_rgba(8,215,185,1)_0%,_rgba(16,170,240,1)_33%,_rgba(98,65,246,1)_66%,_rgba(169,2,255,1)_100%)] text-white '>Login</Link>
       </div>
     </header>
   )

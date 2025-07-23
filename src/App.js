@@ -8,12 +8,14 @@ import { Home } from './pages/home';
 import { AboutUs } from './pages/about-us';
 import { ContactUs } from './pages/contact-us';
 import 'leaflet/dist/leaflet.css';
+import Login from './pages/login';
 
 
 function App() {
   return (
     <div>
       <Routes>
+        <Route path="/login" element={<Login />} />
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/contact" element={<ContactUs />} />
