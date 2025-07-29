@@ -1,4 +1,13 @@
+import { useState } from "react";
+
 export default function Login() {
+    const [password, setPassword] = useState(true);
+    const openEye = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMSIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB4PSIwIiB5PSIwIiB2aWV3Qm94PSIwIDAgNTExLjk5OSA1MTEuOTk5IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCA1MTIgNTEyIiB4bWw6c3BhY2U9InByZXNlcnZlIj48Zz48cGF0aCBkPSJNNTA4Ljc0NSAyNDYuMDQxYy00LjU3NC02LjI1Ny0xMTMuNTU3LTE1My4yMDYtMjUyLjc0OC0xNTMuMjA2UzcuODE4IDIzOS43ODQgMy4yNDkgMjQ2LjAzNWExNi44OTYgMTYuODk2IDAgMCAwIDAgMTkuOTIzYzQuNTY5IDYuMjU3IDExMy41NTcgMTUzLjIwNiAyNTIuNzQ4IDE1My4yMDZzMjQ4LjE3NC0xNDYuOTUgMjUyLjc0OC0xNTMuMjAxYTE2Ljg3NSAxNi44NzUgMCAwIDAgMC0xOS45MjJ6TTI1NS45OTcgMzg1LjQwNmMtMTAyLjUyOSAwLTE5MS4zMy05Ny41MzMtMjE3LjYxNy0xMjkuNDE4IDI2LjI1My0zMS45MTMgMTE0Ljg2OC0xMjkuMzk1IDIxNy42MTctMTI5LjM5NSAxMDIuNTI0IDAgMTkxLjMxOSA5Ny41MTYgMjE3LjYxNyAxMjkuNDE4LTI2LjI1MyAzMS45MTItMTE0Ljg2OCAxMjkuMzk1LTIxNy42MTcgMTI5LjM5NXoiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjEiIGRhdGEtb3JpZ2luYWw9IiMwMDAwMDAiPjwvcGF0aD48cGF0aCBkPSJNMjU1Ljk5NyAxNTQuNzI1Yy01NS44NDIgMC0xMDEuMjc1IDQ1LjQzMy0xMDEuMjc1IDEwMS4yNzVzNDUuNDMzIDEwMS4yNzUgMTAxLjI3NSAxMDEuMjc1UzM1Ny4yNzIgMzExLjg0MiAzNTcuMjcyIDI1NnMtNDUuNDMzLTEwMS4yNzUtMTAxLjI3NS0xMDEuMjc1em0wIDE2OC43OTFjLTM3LjIzIDAtNjcuNTE2LTMwLjI4Ny02Ny41MTYtNjcuNTE2czMwLjI4Ny02Ny41MTYgNjcuNTE2LTY3LjUxNiA2Ny41MTYgMzAuMjg3IDY3LjUxNiA2Ny41MTYtMzAuMjg2IDY3LjUxNi02Ny41MTYgNjcuNTE2eiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMSIgZGF0YS1vcmlnaW5hbD0iIzAwMDAwMCI+PC9wYXRoPjwvZz48L3N2Zz4=';
+    const closeEye = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMSIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB4PSIwIiB5PSIwIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTEyIDUxMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgY2xhc3M9IiI+PGc+PHBhdGggZD0ibTc5Ljg5MSA2NS4wNzggNy4yNy03LjI3Qzg3LjY5IDU5Ljc4NyA4OCA2MS44NTYgODggNjRjMCAxMy4yMzQtMTAuNzY2IDI0LTI0IDI0LTIuMTQ0IDAtNC4yMTMtLjMxLTYuMTkyLS44MzlsNy4yNy03LjI3YTE1LjkyOSAxNS45MjkgMCAwIDAgMTQuODEzLTE0LjgxM3ptNDcuNjA1LTMuMDIxYy0uNDkyLS44ODUtNy40Ny0xMy4xMTItMjEuMTEtMjMuNDc0bC01LjgyMSA1LjgyMWM5Ljk0NiA3LjMxMyAxNi4yNDggMTUuODQyIDE4LjcyOSAxOS42MDJDMTE0LjU1MyA3MS4yMjUgOTUuOTU1IDk2IDY0IDk2Yy00Ljc5MiAwLTkuMjQ4LS42MTMtMTMuNDQxLTEuNTkxbC02LjU3MyA2LjU3M0M1MC4wMjkgMTAyLjgzNSA1Ni42NzEgMTA0IDY0IDEwNGM0MS44NzMgMCA2Mi42MzMtMzYuNTA0IDYzLjQ5Ni0zOC4wNTdhMy45OTcgMy45OTcgMCAwIDAgMC0zLjg4NnptLTE2LjY2OC0zOS4yMjktODggODhDMjIuMDQ3IDExMS42MDkgMjEuMDIzIDExMiAyMCAxMTJzLTIuMDQ3LS4zOTEtMi44MjgtMS4xNzJhMy45OTcgMy45OTcgMCAwIDEgMC01LjY1NmwxMS4xOTYtMTEuMTk2QzEwLjI2OCA4My4wNDkgMS4wNzEgNjYuOTY0LjUwNCA2NS45NDNhNCA0IDAgMCAxIDAtMy44ODdDMS4zNjcgNjAuNTA0IDIyLjEyNyAyNCA2NCAyNGMxMC44MjcgMCAyMC4yMDUgMi40NyAyOC4yMjIgNi4xMjJsMTIuOTUtMTIuOTVjMS41NjMtMS41NjMgNC4wOTQtMS41NjMgNS42NTYgMHMxLjU2MyA0LjA5NCAwIDUuNjU2ek0zNC4zMzMgODguMDExIDQ0LjQ2IDc3Ljg4NEM0MS42NjMgNzMuOTYgNDAgNjkuMTc1IDQwIDY0YzAtMTMuMjM0IDEwLjc2Ni0yNCAyNC0yNCA1LjE3NSAwIDkuOTYgMS42NjMgMTMuODg0IDQuNDU5bDguMTg5LTguMTg5Qzc5LjYwMyAzMy42NzkgNzIuMjUxIDMyIDY0IDMyIDMyLjA0NSAzMiAxMy40NDcgNTYuNzc1IDguNzA3IDYzLjk5NGMzLjAxIDQuNTYyIDExLjY2MiAxNi4xMSAyNS42MjYgMjQuMDE3em0xNS45MzQtMTUuOTM1IDIxLjgwOS0yMS44MDlDNjkuNjk3IDQ4Ljg2MiA2Ni45NTggNDggNjQgNDhjLTguODIyIDAtMTYgNy4xNzgtMTYgMTYgMCAyLjk1OC44NjIgNS42OTcgMi4yNjcgOC4wNzZ6IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIxIiBkYXRhLW9yaWdpbmFsPSIjMDAwMDAwIiBjbGFzcz0iIj48L3BhdGg+PC9nPjwvc3ZnPg==';
+
+    const handleShowPassword = () => {
+        setPassword(prevState=> !prevState)
+    }
     return (
         <>
             <div className="relative flex min-h-screen flex-1 bg-[#000f2c] overflow-hidden">
@@ -11,7 +20,7 @@ export default function Login() {
                                 className="h-16 w-auto"
                             />
                             <h2 className="mt-8 text-2xl/9 font-medium tracking-tight text-white font-oxanium">Sign in to your account</h2>
-                           
+
                         </div>
 
                         <div className="mt-10">
@@ -39,15 +48,20 @@ export default function Login() {
                                             Password
                                         </label>
                                         <div className="mt-2">
-                                            <input
-                                                id="password"
-                                                name="password"
-                                                type="password"
-                                                required
-                                                autoComplete="current-password"
-                                                placeholder="Password"
-                                                className="w-full bg-[#1E3954] rounded-[20px] px-6 py-4 font-lato text-base text-white focus:outline-none"
-                                            />
+                                            <div className="relative">
+                                                <input
+                                                    id="password"
+                                                    name="password"
+                                                    type={password ? 'password': 'text'}
+                                                    required
+                                                    autoComplete="current-password"
+                                                    placeholder="Password"
+                                                    className="w-full bg-[#1E3954] rounded-[20px] px-6 py-4 font-lato text-base text-white focus:outline-none"
+                                                />
+                                                <button type="button" onClick={handleShowPassword}>
+                                                    <img className="h-6 w-6 absolute right-6 top-1/2 -translate-y-1/2" src={password ? closeEye : openEye} />
+                                                </button>
+                                            </div>
                                         </div>
                                     </div>
 
@@ -158,8 +172,8 @@ export default function Login() {
                         </div>
                     </div>
                 </div>
-                <img src="/circle2.png" alt="" className="absolute h-screen left-[40%] -translate-x-1/2 top-[40%] overflow-hidden"/>
-                <img src="/bg_pattern.png" alt="" className="absolute right-0 -top-10 h-screen"/>
+                <img src="/circle2.png" alt="" className="absolute h-screen left-[40%] -translate-x-1/2 top-[40%] overflow-hidden" />
+                <img src="/bg_pattern.png" alt="" className="absolute right-0 -top-10 h-screen" />
             </div>
         </>
     )

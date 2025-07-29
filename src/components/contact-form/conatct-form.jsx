@@ -18,6 +18,9 @@ export const ContactForm = () => {
             desc: 'Texas, USA',
         },
     ]
+    const handleSubmit = () => {
+
+    }
     return (
         <div className="relative max-w-7xl mx-auto mt-20 px-6">
             <div className="relative z-20 p-10 sm:p-16 rounded-[46px] bg-gradient-to-b from-[rgba(255,255,255,0.1)] to-[rgba(255,255,255,0.05)] border border-t-0 border-l-0 border-b-[rgba(0,170,108,0.5)] border-r-[rgba(0,170,108,0.5)] mt-20">
@@ -25,7 +28,7 @@ export const ContactForm = () => {
                     <div className="lg:w-[55%]">
                         <Map/>
                     </div>
-                    <form onSubmit="" className="flex-1 flex flex-col gap-6">
+                    <form onSubmit={handleSubmit} className="flex-1 flex flex-col gap-6">
                         <input type="text" placeholder="Name" className="bg-[#1E3954] rounded-[20px] px-6 py-5 font-lato text-base text-white focus:outline-none" />
                         <input type="email" placeholder="Email Adress" className="bg-[#1E3954] rounded-[20px] px-6 py-5 font-lato text-base text-white focus:outline-none" />
                         <textarea name="" id="" placeholder="Message" className="bg-[#1E3954] rounded-[20px] px-6 py-5 font-lato text-base text-white focus:outline-none"></textarea>

@@ -32,13 +32,13 @@ export const HowItWork = () => {
             <p className='font-oxanium font-medium text-2xl text-white mb-12'>For Talent Teams</p>
             <List steps={talents} />
           </div>
-          <div class="md:hidden bg-[linear-gradient(90deg,rgba(75,186,206,0)_0%,rgba(75,186,206,.2)_50%,rgba(75,186,206,0)_100%)] h-[2px]"></div>
+          <div className="md:hidden bg-[linear-gradient(90deg,rgba(75,186,206,0)_0%,rgba(75,186,206,.2)_50%,rgba(75,186,206,0)_100%)] h-[2px]"></div>
           <div className='hidden md:block bg-[linear-gradient(180deg,rgba(75,186,206,0)_0%,rgba(75,186,206,.2)_50%,rgba(75,186,206,0)_100%)] w-[2px]'></div>
           <div>
             <p className='font-oxanium font-medium text-2xl text-white mb-12'>For Referrers</p>
             <List steps={refferals} />
           </div>
-          <div class="md:hidden bg-[linear-gradient(90deg,rgba(75,186,206,0)_0%,rgba(75,186,206,.2)_50%,rgba(75,186,206,0)_100%)] h-[2px]"></div>
+          <div className="md:hidden bg-[linear-gradient(90deg,rgba(75,186,206,0)_0%,rgba(75,186,206,.2)_50%,rgba(75,186,206,0)_100%)] h-[2px]"></div>
           <div className='hidden md:block bg-[linear-gradient(180deg,rgba(75,186,206,0)_0%,rgba(75,186,206,.2)_50%,rgba(75,186,206,0)_100%)] w-[2px]'></div>
           <div>
             <p className='font-oxanium font-medium text-2xl text-white mb-12'>For Recruiters</p>

@@ -47,10 +47,10 @@ export const AuraCore = ({ withoutHeading }) => {
           </div>
         </>
       }
-      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 xl:gap-20 px-6 mt-16">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 xl:gap-20 px-6 mt-16">
         {cardData.map((item, index) => {
           return (
-            <Card item={item} index={index} />
+            <Card item={item} key={index} />
           )
         })}
       </div>
