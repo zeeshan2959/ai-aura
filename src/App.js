@@ -11,6 +11,7 @@ import 'leaflet/dist/leaflet.css';
 import Login from './pages/login';
 import { TermsAnsConditions } from './pages/terms-and-conditions';
 import { PrivacyPolicy } from './pages/privacy-policy';
+import { Products } from './pages/products';
 
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
+        <Route path="/products" element={<Products />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="/terms-conditions" element={<TermsAnsConditions />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
