@@ -9,7 +9,7 @@ export const WhatIsAiAura = () => {
                         </p>
                     </div>
                     <div className="mt-4 sm:mt-0 w-full md:w-1/2 h-[350px] rounded-xl overflow-hidden">
-                        <img src="/ai_aura.png" alt="AI AURA" className="h-full w-full"/>
+                        <img src="/about.jpg" alt="AI AURA" className="h-full w-full object-cover"/>
                     </div>
                 </div>
             </div>
